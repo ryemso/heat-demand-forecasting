@@ -1,5 +1,20 @@
 # Heat Demand Forecasting
 
+> **AI / ML Research** · 2025.06–07 · 팀 30%
+
+## Project at a glance
+
+| 항목 | 내용 |
+|---|---|
+| 문제 / 접근 | 기상·열수요 시계열 예측, 데이터 경계 및 스케일링 검증 |
+| 결과 | 검증 RMSE 21.7 → 17.2 (팀 실험) |
+| 기술 | Python · TensorFlow/Keras · CNN · BiLSTM · Attention |
+| 참여 | 2025.06–07 · 팀 30% (본인 확인 기준) |
+
+[프로젝트 아카이브](https://ryemso.github.io/Portpolio/#archive) · [직무별 포트폴리오](https://ryemso.github.io/Portpolio/)
+
+---
+
 기상 데이터와 지역난방 열수요를 결합해 **시간대별 열수요를 예측**한 시계열 프로젝트입니다.
 
 ## Problem
@@ -66,4 +81,4 @@ LSTM 계열 구조를 순차적으로 비교하면서 CNN의 국소 패턴 추�
 
 ## Portfolio
 
-[AI / Machine Learning Portfolio](https://kimsportpolio.netlify.app/?ver=ai)
+[AI / Machine Learning Portfolio](https://ryemso.github.io/Portpolio/?ver=ai)
